@@ -1,0 +1,14 @@
+body {
+  --bg-color: white;
+  --text-color: black;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+body.dark {
+  --bg-color: #121212;
+  --text-color: #eee;
+  --accent: #818cf8;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
